@@ -1,17 +1,17 @@
-# Cypher7 - Log & Data Analyzer
+# GoodMan - Log & Data Analyzer
 
-**Cypher7** is a lightweight, dark-themed web tool designed for real-time log parsing, error detection, and data preview.
+**GoodMan** is a lightweight, dark-themed web tool designed for real-time log parsing, error detection, and data preview.
 
 ---
 
 ## 🛠️ Installation & Setup Guide
 
-Follow these simple steps to run **Cypher7** locally on your machine or Termux:
+Follow these simple steps to run **GoodMan** locally on your machine or Termux:
 
 ### 1. Clone the Repository
 ```bash
-git clone [https://github.com/Cypheeeeer7/cypher7.git](https://github.com/Cypheeeeer7/cypher7.git)
-cd cypher7
+git clone [https://github.com/GoodManRuto/Cypheeeeer7-Log-Data-Analyzer.git](https://github.com/GoodManRuto/Cypheeeeer7-Log-Data-Analyzer.git)
+cd Cypheeeeer7-Log-Data-Analyzer
  Install Dependencies
 
 Make sure you have Python installed, then run
