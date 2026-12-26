@@ -164,6 +164,17 @@
 </div>
 
 <script>
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+
+const zone = document.querySelector('.upload-section');
+zone.addEventListener('dragover', e => e.preventDefault());
+zone.addEventListener('drop', e => {
+    e.preventDefault();
+    if (!e.dataTransfer.files.length) return;
+    document.getElementById('fileInput').files = e.dataTransfer.files;
+    uploadFile();
+});
+
 async function uploadFile() {
     const fileInput = document.getElementById('fileInput');
     if (!fileInput.files.length) return;
@@ -192,13 +203,13 @@ async function uploadFile() {
             tableBody.innerHTML = '';
 
             let headerRow = '<tr>';
-            data.columns.forEach(col => headerRow += `<th>${col}</th>`);
+            data.columns.forEach(col => headerRow += `<th>${esc(col)}</th>`);
             headerRow += '</tr>';
             tableHead.innerHTML = headerRow;
 
             data.preview.forEach(row => {
                 let bodyRow = '<tr>';
-                data.columns.forEach(col => bodyRow += `<td>${row[col] || ''}</td>`);
+                data.columns.forEach(col => bodyRow += `<td>${esc(row[col])}</td>`);
                 bodyRow += '</tr>';
                 tableBody.innerHTML += bodyRow;
             });
