@@ -10,8 +10,8 @@ Follow these simple steps to run **GoodMan** locally on your machine or Termux:
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/GoodManRuto/Cypheeeeer7-Log-Data-Analyzer.git
-cd Cypheeeeer7-Log-Data-Analyzer
+git clone https://github.com/GoodManRuto/GoodMan-Log-Analyzer.git
+cd GoodMan-Log-Analyzer
 ```
 
 ### 2. Install dependencies (needs Python)
